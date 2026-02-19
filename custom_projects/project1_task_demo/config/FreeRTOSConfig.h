@@ -22,7 +22,10 @@
 #define INCLUDE_vTaskDelete           1
 #define INCLUDE_vTaskSuspend          1
 #define INCLUDE_xTaskGetSchedulerState 1
+
 #define configUSE_MALLOC_FAILED_HOOK 1
+#define INCLUDE_uxTaskGetStackHighWaterMark 1
+#define configUSE_COUNTING_SEMAPHORES 1
 
 
 #endif
